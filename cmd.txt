@@ -1,0 +1,1 @@
+write_cfgmem -format mcs -size 16 -interface SPIx4 -loadbit {up 0x00000000 "D:/4.fpga_code/100t/29_hs_ad_da/prj/hs_ad_da.runs/impl_1/hs_ad_da.bit" } -checksum -force -disablebitswap -file "D:/4.fpga_code/100t/29_hs_ad_da/prj/hs_ad_da.runs/impl_1/shiboqi/shiboqi"
